@@ -6,6 +6,8 @@
 
 <img width="200px" src="./docs/images/ipfs-archivists.svg" />
 
+[简体中文](./README.zh.md)
+
 <small>_(IPFS Archivists)_</small>    
 
 *Still in development, Pull Requests are welcomed.*
@@ -27,7 +29,7 @@ Alternative to [Ubuntu Pastebin](https://paste.ubuntu.com/).
 <!-- - [Gallery](https://paste.shoujo.io/gallery) shows *Public* snippets -->
 - Stored in [IPFS](https://ipfs.io/) distributed network
 - *AES-GCM* Encryption
-- Open API (CORS Origin `*`)
+- OpenAPI (CORS Origin `*`)
 - File upload (API Only)
 - Cache by CDN (or [IPFS Gateway](https://cloudflare-ipfs.com))
 - Syntax highlight by [Prismjs](https://github.com/PrismJS/prism)
